@@ -1,0 +1,16 @@
+:host {
+    .header {
+        background-color: var(--primary-10);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        padding: 0 20px;
+        height: 100px;
+        display: flex;
+        align-items: center;
+
+        .header__title {
+            flex: 1;
+        }
+
+        .header__menu {}
+    }
+}

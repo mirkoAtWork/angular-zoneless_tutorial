@@ -1,0 +1,13 @@
+<div class="menu">
+    {{ statusMessage }}
+    @if(isAccountVisible()) {
+    <button (click)="onAccountClick()"
+            class="account"
+            [class]="_isAccountOpened() ? 'account-opened' : 'account-closed'">👤</button>
+    }
+    @if(isMenuVisible()) {
+    <button class="menu"
+            [class]="_isMenuOpened() ? 'menu-opened' : 'menu-closed'"
+            (click)="onMenuClick()">{{ _isMenuOpened() ? '🎹' : '🖇' }}</button>
+    }
+</div>
